@@ -1,0 +1,2 @@
+# kakezansensha
+privacy policy
